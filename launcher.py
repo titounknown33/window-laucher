@@ -7,6 +7,7 @@ import wmi
 from flask import Flask, flash, redirect, url_for, render_template_string, jsonify
 import win32gui
 import win32process
+import sys
 
 app = Flask(__name__)
 app.secret_key = "your_secret_key"  # Needed for flashing
